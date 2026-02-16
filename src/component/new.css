@@ -1,0 +1,275 @@
+*{
+    div{
+        border: 2px solid black;
+    }
+}
+.main{
+    max-width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+}
+.top{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+}
+.t-1{
+  flex: 1;
+  color: white;
+  align-items: center;
+}
+.t-2{
+  flex: 1;
+  color: white;
+  align-items: center;
+}
+.t-3{
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+.t33{
+  color: yellow;
+  background-color: black;
+  height: 50px;
+  width: 100px;
+  border: 2px solid yellow;
+  border-radius: 10px;
+}
+.t-4{
+  flex: 1;
+  color: white;
+  align-items: center;
+}
+.t-5{
+  flex: 1;
+  color: white;
+}
+.t-6{
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+.search-img{
+  width: 20px;
+}
+.t66{
+  height: 50px;
+  width: 230px;
+  padding-right: 30px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.t-7{
+  flex: 1;
+  color: yellow;
+  border: 2px solid yellow;
+  border-radius: 20px;
+}
+.t-8{
+  flex: 1;
+  color: white
+}
+.t-9{
+  flex: 1;
+  color: white;
+}
+.middle{
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+}
+.m1{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+.m2{
+  flex: 7;
+  
+}
+.m3{
+  flex: 2;
+  display: flex;
+}
+.m-1{
+  flex: 1;
+  display: flex;
+  align-items: end;
+  justify-content: end;
+  color: white;
+}
+.m-2{
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+.gtr{
+  height: 20px;
+}
+.m-3{
+  flex: 2;
+  display: flex;
+  align-items: center;
+  color: yellow;
+}
+.bottom{
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+  justify-content: start;
+}
+.b1{
+    height: 50px;
+    width: 150px;
+    background-color: gray;
+    color: yellow;
+    border-radius: 10px;
+}
+.b1:hover{
+  background-color: rgba(255, 255, 0, 0.647);
+}
+.b2{
+  height: 50px;
+  width: 100px;
+  border-radius: 10px;
+  background-color: black;
+  color: yellow;
+  border: 1px solid yellow;
+}
+.footer{
+  flex: 3;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.f1{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 20px;
+    width: 300px;
+}
+.f-1{
+    flex: 3;
+    display: flex;
+    border: none;
+}
+.salim{
+  height: 200px;
+  width: 400px;
+  border-radius: 17px;
+  margin: 5px;
+}
+.f11{
+  position: fixed;
+  left: 20px;
+  position: absolute;
+}
+.f-11{
+    flex: 1;
+    border: none;
+}
+.f2{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 20px;
+    width: 300px;
+}
+.f-2{
+    flex: 3;
+    display: flex;
+    border: none;
+}
+.sulai{
+  height: 200px;
+  width: 400px;
+  border-radius: 17px;
+  margin: 5px;
+}
+.f22{
+ position: absolute;
+ color: yellow;
+ background-color: black;
+ border-radius: 5px;
+ margin-top: 180px;
+ margin-left: 9px;
+}
+.f-22{
+    flex: 1;
+    border: none;
+}
+.f3{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 20px;
+    width: 300px;
+}
+.f-3{
+    flex: 3;
+    display: flex;
+    border: none;
+}
+.dj{
+  height: 200px;
+  width: 400px;
+  border-radius: 17px;
+  margin: 5px;
+}
+.f33{
+ position: absolute;
+ color: yellow;
+ background-color: black;
+ border-radius: 5px;
+ margin-top: 180px;
+ margin-left: 9px;
+}
+.f-33{
+    flex: 1;
+    border: none;
+}
+.f4{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 20px;
+    width: 300px;
+}
+.f-4{
+    flex: 3;
+    display: flex;
+    border: none;
+}
+.rahul{
+  height: 200px;
+  width: 400px;
+  border-radius: 17px;
+  margin: 5px;
+}
+.f44{
+ position: absolute;
+ color: yellow;
+ background-color: black;
+ border-radius: 5px;
+ margin-top: 180px;
+ margin-left: 9px;
+}
+.f-44{
+    flex: 1;
+    border: none;
+}
