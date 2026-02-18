@@ -1,13 +1,14 @@
 
-import './App.css'
-import New from './component/new'
-
+import Karan from "./component/Karan"
 function App() {
 
   return (
 <>
+   <div className='app'>
 
-<New/>
+  
+   </div>
+<Karan/>
 </>
   )
 }

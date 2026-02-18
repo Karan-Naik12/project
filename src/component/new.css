@@ -167,7 +167,8 @@
 }
 .salim{
   height: 200px;
-  width: 400px;
+  width: 100%;
+  max-width: 400px;
   border-radius: 17px;
   margin: 5px;
 }
@@ -195,7 +196,8 @@
 }
 .sulai{
   height: 200px;
-  width: 400px;
+  width: 100%;
+  max-width: 400px;
   border-radius: 17px;
   margin: 5px;
 }
@@ -226,7 +228,8 @@
 }
 .dj{
   height: 200px;
-  width: 400px;
+  width: 100%;
+  max-width: 400px;
   border-radius: 17px;
   margin: 5px;
 }
@@ -257,7 +260,8 @@
 }
 .rahul{
   height: 200px;
-  width: 400px;
+  width: 100%;
+  max-width: 400px;
   border-radius: 17px;
   margin: 5px;
 }

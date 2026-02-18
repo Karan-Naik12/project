@@ -78,7 +78,7 @@ function New() {
         <div className='f1'>
             <div className='f-1'>
                 <img src={img1} alt="" srcSet=''className='salim'/>
-                <div className='f11'>$14999</div>
+                
             </div>
             <div className='f-11'> 
                 <p>Salim Merchant</p>
